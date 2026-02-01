@@ -31,12 +31,5 @@ The model is trained and evaluated via the command line and achieves
 
 ---
 
-## Folder Structure
-CNN_Keras/
-│
-├── CNN_MNIST.py
-│
-└── cnn/
-    ├── __init__.py
-    └── neural_network.py
+
 
