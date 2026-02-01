@@ -1,0 +1,30 @@
+{
+    "sourceFile": "README.md",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1769949205310,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1769949211535,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -31,4 +31,11 @@\n \n ---\n \n ## Folder Structure\n+CNN_Keras/\n+│\n+├── CNN_MNIST.py\n+│\n+└── cnn/\n+├── init.py\n+└── neural_network.py\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1769949246071,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -36,6 +36,5 @@\n │\n ├── CNN_MNIST.py\n │\n └── cnn/\n-├── init.py\n-└── neural_network.py\n\\ No newline at end of file\n+├── __init__.py\n"
+                },
+                {
+                    "date": 1769949261767,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -36,5 +36,7 @@\n │\n ├── CNN_MNIST.py\n │\n └── cnn/\n-├── __init__.py\n+    ├── __init__.py\n+    └── neural_network.py\n+\n"
+                }
+            ],
+            "date": 1769949205310,
+            "name": "Commit-0",
+            "content": "# Handwritten Digit Recognition using CNN (MNIST)\n\nThis project implements a **Convolutional Neural Network (CNN)** using **TensorFlow/Keras**\nto classify handwritten digits from the **MNIST dataset**.\n\nThe model is trained and evaluated via the command line and achieves\n**~99% accuracy** on the test dataset.\n\n---\n\n## Dataset\n- MNIST handwritten digits dataset (0–9)\n- Automatically downloaded using TensorFlow\n\n---\n\n## Model\n- Convolutional Neural Network (CNN)\n- 3 Convolution layers\n- ReLU activation\n- MaxPooling layers\n- Softmax output layer\n\n---\n\n## Tech Stack\n- Python 3.11\n- TensorFlow / Keras\n- NumPy\n- Matplotlib\n\n---\n\n## Folder Structure\n"
+        }
+    ]
+}

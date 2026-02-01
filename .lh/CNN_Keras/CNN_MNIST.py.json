@@ -1,0 +1,18 @@
+{
+    "sourceFile": "CNN_Keras/CNN_MNIST.py",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1769948650839,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1769948650839,
+            "name": "Commit-0",
+            "content": "import tensorflow as tf\r\nfrom tensorflow.keras.datasets import mnist\r\nfrom tensorflow.keras.optimizers import Adam\r\nfrom cnn.neural_network import CNN\r\n\r\n# Load MNIST\r\n(x_train, y_train), (x_test, y_test) = mnist.load_data()\r\n\r\n# Normalize\r\nx_train = x_train.astype(\"float32\") / 255.0\r\nx_test = x_test.astype(\"float32\") / 255.0\r\n\r\n# Reshape → channels_last\r\nx_train = x_train.reshape(-1, 28, 28, 1)\r\nx_test = x_test.reshape(-1, 28, 28, 1)\r\n\r\n# Build model\r\nmodel = CNN.build(28, 28, 1, 10)\r\n\r\n# Compile\r\nmodel.compile(\r\n    optimizer=Adam(),\r\n    loss=\"sparse_categorical_crossentropy\",\r\n    metrics=[\"accuracy\"]\r\n)\r\n\r\n# Train\r\nmodel.fit(\r\n    x_train,\r\n    y_train,\r\n    epochs=3,\r\n    batch_size=128,\r\n    validation_split=0.1\r\n)\r\n\r\n# Evaluate\r\nloss, accuracy = model.evaluate(x_test, y_test)\r\nprint(\"Test accuracy:\", accuracy)\r\n"
+        }
+    ]
+}
